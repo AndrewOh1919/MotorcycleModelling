@@ -1,0 +1,65 @@
+"Prediction","Reference","Freq"
+"killed","killed",28
+"severe injury","killed",0
+"other visible injury","killed",0
+"complaint of pain","killed",0
+"suspected serious injury","killed",0
+"suspected minor injury","killed",0
+"possible injury","killed",0
+"no injury","killed",1
+"killed","severe injury",0
+"severe injury","severe injury",112
+"other visible injury","severe injury",0
+"complaint of pain","severe injury",0
+"suspected serious injury","severe injury",0
+"suspected minor injury","severe injury",0
+"possible injury","severe injury",0
+"no injury","severe injury",1
+"killed","other visible injury",3
+"severe injury","other visible injury",5
+"other visible injury","other visible injury",291
+"complaint of pain","other visible injury",0
+"suspected serious injury","other visible injury",0
+"suspected minor injury","other visible injury",0
+"possible injury","other visible injury",0
+"no injury","other visible injury",4
+"killed","complaint of pain",0
+"severe injury","complaint of pain",3
+"other visible injury","complaint of pain",17
+"complaint of pain","complaint of pain",184
+"suspected serious injury","complaint of pain",0
+"suspected minor injury","complaint of pain",0
+"possible injury","complaint of pain",0
+"no injury","complaint of pain",13
+"killed","suspected serious injury",1
+"severe injury","suspected serious injury",27
+"other visible injury","suspected serious injury",0
+"complaint of pain","suspected serious injury",0
+"suspected serious injury","suspected serious injury",0
+"suspected minor injury","suspected serious injury",0
+"possible injury","suspected serious injury",0
+"no injury","suspected serious injury",0
+"killed","suspected minor injury",0
+"severe injury","suspected minor injury",2
+"other visible injury","suspected minor injury",42
+"complaint of pain","suspected minor injury",0
+"suspected serious injury","suspected minor injury",0
+"suspected minor injury","suspected minor injury",0
+"possible injury","suspected minor injury",0
+"no injury","suspected minor injury",0
+"killed","possible injury",1
+"severe injury","possible injury",0
+"other visible injury","possible injury",1
+"complaint of pain","possible injury",23
+"suspected serious injury","possible injury",0
+"suspected minor injury","possible injury",0
+"possible injury","possible injury",0
+"no injury","possible injury",0
+"killed","no injury",1
+"severe injury","no injury",8
+"other visible injury","no injury",6
+"complaint of pain","no injury",8
+"suspected serious injury","no injury",0
+"suspected minor injury","no injury",0
+"possible injury","no injury",0
+"no injury","no injury",190
